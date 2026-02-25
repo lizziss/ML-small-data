@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files
+*.csv
+!variant_5_Male.csv
+
+# Virtual environments
+venv/
+env/
